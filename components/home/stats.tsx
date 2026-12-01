@@ -3,19 +3,19 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 const stats = [
   {
-    value: 117,
+    value: 20,
     suffix: "+",
     description:
       "Projects Delivered. Websites, SEO campaigns, and digital growth initiatives launched successfully.",
   },
   {
-    value: 315,
-    suffix: "%",
+    value: 215,
+    suffix: "+",
     description:
       "Avg Traffic Growth. Helping clients increase visibility through strategic SEO & marketing.",
   },
   {
-    value: 97,
+    value: 15,
     suffix: "+",
     description:
       "Businesses Supported. Trusted by startups, local businesses, and growing brands.",

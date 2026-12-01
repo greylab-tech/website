@@ -1,8 +1,8 @@
 const logos = [
-  { src: "/images/R5OjBjA0fyDHpKcO4JHBhzegc.svg", width: 82, height: 52 },
-  { src: "/images/gywBto16SnePVdB0X4VIvsNIko.svg", width: 80, height: 32 },
-  { src: "/images/43y6a9S3lwg85DGiCVfFEDarO4E.svg", width: 100, height: 44 },
-  { src: "/images/0d1APF7he4ogxXZ0aLGxqsHA.svg", width: 145, height: 28 },
+  { src: "/images/brand-strip/loam-lilt.webp", width: 80, height: 54 },
+  { src: "/images/brand-strip/elvaru.webp", width: 108, height: 19 },
+  { src: "/images/brand-strip/neravale.webp", width: 126, height: 29 },
+  { src: "/images/brand-strip/bravokin.webp", width: 145, height: 21 },
 ];
 
 export function BrandStrip() {
